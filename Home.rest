@@ -1,0 +1,3 @@
+Welcome to the terminal-ocaml wiki!
+
+* [[Alternatives]]
