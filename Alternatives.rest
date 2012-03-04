@@ -1,0 +1,10 @@
+ANSITerminal_
+ It supports Windows and POSIX.
+ It depends on neither terminfo nor curses but only use Windows API or escape-sequence.
+
+Lambda-Term_
+ It supports Windows and POSIX.
+ It has many features ex. history editor, mouse handling and widgets...
+
+.. _ANSITerminal: https://forge.ocamlcore.org/projects/ansiterminal/
+.. _Lambda-Term: https://forge.ocamlcore.org/projects/lambda-term/
