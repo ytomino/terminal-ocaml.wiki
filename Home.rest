@@ -1,3 +1,6 @@
 Welcome to the terminal-ocaml wiki!
 
 * [[Alternatives]]
+
+* Introduction of examples
+   [[examples/basicmagazine/vs.ml|VS]]
