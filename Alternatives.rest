@@ -6,5 +6,9 @@ Lambda-Term_
  It supports Windows and POSIX.
  It has many features ex. history editor, mouse handling and widgets...
 
+`OCaml Curses / NCurses`_
+ It's a binding to curses.
+
 .. _ANSITerminal: https://forge.ocamlcore.org/projects/ansiterminal/
 .. _Lambda-Term: https://forge.ocamlcore.org/projects/lambda-term/
+.. _`OCaml Curses / NCurses`: http://www.nongnu.org/ocaml-tmk/
