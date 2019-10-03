@@ -1,0 +1,9 @@
+.. contents::
+
+Device Status Report
+--------------------
+
+Does not FreeBSD Terminal support DSR?
+
+It cannot get the cursor position.
+``echo "\033[6n"`` reports nothing.
