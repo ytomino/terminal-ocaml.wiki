@@ -4,3 +4,6 @@ Welcome to the terminal-ocaml wiki!
 
 * Introduction of examples
    [[examples/basicmagazine/vs.ml|VS]]
+
+* Platform Issues
+   [[FreeBSD]]
